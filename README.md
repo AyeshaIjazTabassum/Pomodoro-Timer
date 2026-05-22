@@ -141,16 +141,13 @@ project-folder/
 
 │── sounds/
     │── bell.mp3
-    │── rain.mp3
-    │── cafe.mp3
-    │── lofi.mp3
 ```
 
 ---
 
 # Running Locally
 
-## Option 1 — VS Code Live Server (Recommended)
+## Option 1: VS Code Live Server (Recommended)
 
 1. Open the project folder in VS Code
 2. Install the "Live Server" extension
@@ -163,7 +160,7 @@ Open with Live Server
 
 ---
 
-## Option 2 — Python HTTP Server
+## Option 2: Python HTTP Server
 
 Run:
 
