@@ -232,7 +232,7 @@ I used ChatGPT during:
 
 ---
 
-## Example 1 — Initial Timer Architecture
+## Example 1: Initial Timer Architecture
 
 ### Prompt
 I asked AI to help structure:
@@ -259,7 +259,7 @@ This significantly improved the emotional UX and made the application feel more 
 
 ---
 
-## Example 2 — UI & Animation Direction
+## Example 2: UI & Animation Direction
 
 ### Prompt
 I asked AI for ideas to make the Pomodoro app feel “startup-grade” instead of academic.
@@ -285,7 +285,7 @@ This created a more cohesive visual identity instead of “feature overload.”
 
 ---
 
-## Example 3 — Responsive Layout Refinement
+## Example 3: Responsive Layout Refinement
 
 ### Prompt
 I requested ideas for making the interface feel immersive on desktop while remaining usable on mobile.
